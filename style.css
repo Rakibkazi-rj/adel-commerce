@@ -1,5 +1,9 @@
+.container{
+    margin-bottom: 10px;
+}
 .orange-bg{
-    background-color: #fceae8
+    background-color: #fceae8;
+    border-radius: 10px;
 }
 .carousel-item{
     padding: 30px 30px;
@@ -9,4 +13,11 @@
 }
 .buy-now-button{
     color: blueviolet;
+    background-color: rgb(248, 63, 7);
+}
+.small{
+    text-align: center;
+}
+.subscribe{
+    height: 100px;
 }

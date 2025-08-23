@@ -4,3 +4,9 @@
 .carousel-item{
     padding: 30px 30px;
 }
+.price{
+    color: rgb(63, 228, 49);
+}
+.buy-now-button{
+    color: blueviolet;
+}
